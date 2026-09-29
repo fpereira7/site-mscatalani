@@ -27,6 +27,12 @@
 # original brand files from the client (web exports live in public/brand)
 /NOVA LOGO - MSCATALANI/
 
+# private planning / commercial docs (not for the repo)
+/docs/
+
+# editor settings
+/.vscode/
+
 # debug
 npm-debug.log*
 yarn-debug.log*
