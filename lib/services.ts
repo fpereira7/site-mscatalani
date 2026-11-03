@@ -25,7 +25,7 @@ export const servicePages: ServicePage[] = [
     metaTitle: "Contabilidade MEI no Rio de Janeiro",
     description:
       "Acompanhamento de MEI no RJ: DAS, obrigações, desenquadramento e o momento certo de migrar de regime — com atendimento direto no WhatsApp.",
-    h1: "Contabilidade para MEI no Rio de Janeiro",
+    h1: "Contabilidade para MEI",
     eyebrow: "MEI",
     intro:
       "O MEI é simples — até deixar de ser. Cuidamos das obrigações do dia a dia e acompanhamos o ponto em que o enquadramento deixa de ser o melhor caminho, para a migração acontecer no tempo certo.",
@@ -56,8 +56,8 @@ export const servicePages: ServicePage[] = [
     ],
     faqs: [
       {
-        q: "Vocês atendem MEI no Rio de Janeiro?",
-        a: "Sim. Atendemos MEI no RJ e região, com canal principal no WhatsApp e orientação clara sobre prazos e enquadramento.",
+        q: "Vocês atendem MEI?",
+        a: "Sim. Acompanhamos o MEI com canal principal no WhatsApp e orientação clara sobre prazos e enquadramento — de qualquer lugar do Brasil.",
       },
       {
         q: "O que acontece se eu passar do limite do MEI?",
@@ -86,7 +86,7 @@ export const servicePages: ServicePage[] = [
     metaTitle: "Abrir empresa e CNPJ no Rio de Janeiro",
     description:
       "Abertura de empresa e CNPJ no RJ: CNAE, tipo societário, regime tributário e documentação — com orientação antes de protocolar.",
-    h1: "Abertura de empresa e CNPJ no Rio de Janeiro",
+    h1: "Abertura de empresa e CNPJ",
     eyebrow: "Abertura",
     intro:
       "Abrir empresa não é só gerar CNPJ. Alinhamos atividade, CNAE, tipo societário e regime tributário para a estrutura nascer adequada ao negócio — não só “rápida”.",
@@ -118,7 +118,7 @@ export const servicePages: ServicePage[] = [
     ],
     faqs: [
       {
-        q: "Quanto tempo leva para abrir uma empresa no RJ?",
+        q: "Quanto tempo leva para abrir uma empresa?",
         a: "Depende do tipo societário, da documentação e das liberações municipais/estaduais. Na conversa inicial damos um prazo realista para o seu caso.",
       },
       {
@@ -131,7 +131,7 @@ export const servicePages: ServicePage[] = [
       },
     ],
     whatsappPrefill:
-      "Olá! Vim pelo site (abertura de empresa) e quero abrir um CNPJ / empresa no RJ.",
+      "Olá! Vim pelo site (abertura de empresa) e quero abrir um CNPJ / empresa.",
     related: ["mei", "simples-nacional", "imposto-de-renda"],
     keywords: [
       "abertura de empresa RJ",
@@ -223,7 +223,7 @@ export const servicePages: ServicePage[] = [
       },
       {
         title: "Para quem é",
-        body: "Empresas no Simples no Rio de Janeiro e região que querem prazo em dia e conversa direta sobre o que muda no negócio.",
+        body: "Empresas no Simples que querem prazo em dia e conversa direta sobre o que muda no negócio — com atendimento digital pelo WhatsApp.",
       },
     ],
     faqs: [
@@ -291,7 +291,7 @@ export const servicePages: ServicePage[] = [
       },
       {
         q: "Atendem só no Rio?",
-        a: "A base é Rio de Janeiro e região, com atendimento digital pelo WhatsApp. Combinamos o formato conforme a necessidade.",
+        a: "O atendimento é digital pelo WhatsApp, para clientes em qualquer lugar do Brasil. Combinamos o formato conforme a necessidade da empresa.",
       },
     ],
     whatsappPrefill:

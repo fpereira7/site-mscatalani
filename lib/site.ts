@@ -21,10 +21,13 @@ export const site = {
   whatsappNumber: "5521984668722",
   whatsappPrefill:
     "Olá! Vim pelo site da MS Catalani e gostaria de conversar sobre contabilidade.",
+  /** Usado em schema / SEO local — não exibir como única área no UI. */
   locality: "Rio de Janeiro",
   region: "RJ",
   country: "BR",
   areaServedLabel: "Rio de Janeiro e região",
+  /** Texto visível: atendimento amplo, não limitado a uma cidade. */
+  serviceAreaDisplay: "Atendimento digital em todo o Brasil",
 } as const;
 
 /** Keywords principais para metadata (busca local + serviços). */

@@ -53,9 +53,9 @@ export function Contact() {
             <dd className="mt-2 text-[1.05rem] text-muted">{site.hours}</dd>
           </div>
           <div>
-            <dt className="eyebrow">Região</dt>
+            <dt className="eyebrow">Cobertura</dt>
             <dd className="mt-2 text-[1.05rem] text-muted">
-              {site.locality}, {site.region} — {site.areaServedLabel}
+              {site.serviceAreaDisplay}
             </dd>
           </div>
           <Image

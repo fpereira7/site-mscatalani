@@ -44,11 +44,12 @@ export default function ServicosIndexPage() {
           <div className="mx-auto max-w-3xl">
             <p className="eyebrow">Serviços</p>
             <h1 className="mt-4 font-serif text-4xl leading-[1.1] text-balance text-olive-deep md:text-5xl">
-              Contabilidade no Rio de Janeiro, por necessidade
+              Contabilidade por necessidade
             </h1>
             <p className="mt-6 text-[1.05rem] leading-relaxed text-muted">
               Escolha o tema que combina com a sua busca. Cada página explica o
-              que cuidamos, dúvidas comuns e o caminho para falar no WhatsApp.
+              que cuidamos, dúvidas comuns e o caminho para falar no WhatsApp —
+              com atendimento digital em todo o Brasil.
             </p>
           </div>
         </section>

@@ -229,7 +229,7 @@ export function ServicePageView({ page }: ServicePageViewProps) {
             </h2>
             <p className="mt-4 max-w-xl text-[1.05rem] leading-relaxed text-muted">
               Chame no WhatsApp com o contexto — respondemos pela conversa, sem
-              formulário. Atendimento em {site.areaServedLabel}.
+              formulário. {site.serviceAreaDisplay}.
             </p>
             <div className="mt-8">
               <CtaLink href={cta.href}>
