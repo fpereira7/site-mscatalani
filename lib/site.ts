@@ -5,7 +5,7 @@ export const site = {
   tagline: "Excelência que organiza. Confiança que transforma.",
   slogan: ["Excelência que organiza", "Confiança que transforma"],
   description:
-    "MS Catalani Contabilidade — excelência que organiza, confiança que transforma. Mais de 20 anos de contabilidade, a maior parte em multinacionais: abertura de empresa, MEI, IR, rotina fiscal, folha e consultoria tributária.",
+    "Contabilidade no Rio de Janeiro para MEI, Simples Nacional e empresas. Abertura de CNPJ, IR, folha, regularização e consultoria tributária — mais de 20 anos de experiência, com atendimento próximo via WhatsApp.",
   ownerName: "Michelle Catalani",
   instagramUrl: "https://www.instagram.com/ms_catalani/",
   instagramHandle: "@ms_catalani",
@@ -14,12 +14,35 @@ export const site = {
   email: "mscatalanic@gmail.com",
   documentsEmail: "mscatalanicontabilidade@gmail.com",
   hours: "Horário comercial, de segunda a sexta",
+  /** Schema.org OpeningHoursSpecification */
+  openingHours: "Mo-Fr 09:00-18:00",
   phoneDisplay: "(21) 98466-8722",
   /** DDI + DDD + número, só dígitos. Ex.: 5521999999999 */
   whatsappNumber: "5521984668722",
   whatsappPrefill:
     "Olá! Vim pelo site da MS Catalani e gostaria de conversar sobre contabilidade.",
+  locality: "Rio de Janeiro",
+  region: "RJ",
+  country: "BR",
+  areaServedLabel: "Rio de Janeiro e região",
 } as const;
+
+/** Keywords principais para metadata (busca local + serviços). */
+export const seoKeywords = [
+  "contabilidade Rio de Janeiro",
+  "contabilidade RJ",
+  "contadora RJ",
+  "MEI Rio de Janeiro",
+  "abertura de empresa RJ",
+  "abrir CNPJ Rio de Janeiro",
+  "Simples Nacional",
+  "contabilidade MEI",
+  "troca de contador",
+  "Imposto de Renda",
+  "folha de pagamento",
+  "consultoria tributária",
+  "MS Catalani",
+] as const;
 
 export type PrimaryCta = {
   href: string;
@@ -28,11 +51,15 @@ export type PrimaryCta = {
   kind: "whatsapp" | "instagram";
 };
 
-export function primaryCta(): PrimaryCta {
+export function whatsappHref(prefill?: string): string {
+  const text = encodeURIComponent(prefill ?? site.whatsappPrefill);
+  return `https://wa.me/${site.whatsappNumber}?text=${text}`;
+}
+
+export function primaryCta(prefill?: string): PrimaryCta {
   if (site.whatsappNumber) {
-    const text = encodeURIComponent(site.whatsappPrefill);
     return {
-      href: `https://wa.me/${site.whatsappNumber}?text=${text}`,
+      href: whatsappHref(prefill),
       label: "Falar no WhatsApp",
       shortLabel: "WhatsApp",
       kind: "whatsapp",
@@ -47,13 +74,14 @@ export function primaryCta(): PrimaryCta {
   };
 }
 
+/** Âncoras com path absoluto para funcionar a partir de /servicos/... */
 export const nav = [
-  { href: "#servicos", label: "Serviços" },
-  { href: "#sobre", label: "Sobre" },
-  { href: "#como-funciona", label: "Como funciona" },
-  { href: "#instagram", label: "Instagram" },
-  { href: "#faq", label: "Dúvidas" },
-  { href: "#contato", label: "Contato" },
+  { href: "/#servicos", label: "Serviços" },
+  { href: "/#sobre", label: "Sobre" },
+  { href: "/#como-funciona", label: "Como funciona" },
+  { href: "/#instagram", label: "Instagram" },
+  { href: "/#faq", label: "Dúvidas" },
+  { href: "/#contato", label: "Contato" },
 ] as const;
 
 type ServiceItem = { label: string; detail?: string };

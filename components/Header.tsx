@@ -48,7 +48,7 @@ export function Header() {
         Ir para o conteúdo
       </a>
       <div className="mx-auto flex h-[4.5rem] max-w-6xl items-center justify-between px-5 md:px-8">
-        <a href="#topo" aria-label="MS Catalani — início">
+        <a href="/" aria-label="MS Catalani — início">
           <Wordmark priority />
         </a>
 

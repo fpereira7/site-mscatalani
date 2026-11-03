@@ -52,9 +52,15 @@ export function Contact() {
             <dt className="eyebrow">Atendimento</dt>
             <dd className="mt-2 text-[1.05rem] text-muted">{site.hours}</dd>
           </div>
+          <div>
+            <dt className="eyebrow">Região</dt>
+            <dd className="mt-2 text-[1.05rem] text-muted">
+              {site.locality}, {site.region} — {site.areaServedLabel}
+            </dd>
+          </div>
           <Image
             src="/brand/logo-simplificada.png"
-            alt=""
+            alt="Logo MS Catalani Contabilidade"
             width={640}
             height={648}
             className="h-auto w-16 pt-2"

@@ -18,6 +18,12 @@ export function Footer() {
         </div>
 
         <nav aria-label="Rodapé" className="flex flex-col gap-3">
+          <a
+            href="/servicos"
+            className="text-[0.72rem] tracking-[0.16em] text-cream/75 uppercase transition hover:text-cream"
+          >
+            Páginas de serviço
+          </a>
           {nav.map((item) => (
             <a
               key={item.href}
