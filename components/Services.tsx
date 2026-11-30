@@ -1,19 +1,16 @@
 import { CtaLink } from "@/components/CtaLink";
 import { IconBuilding, IconChart, IconScale } from "@/components/Icons";
 import { getServicePath, servicePages } from "@/lib/services";
-import { extraServices, primaryCta, serviceGroups } from "@/lib/site";
+import { serviceGroups } from "@/lib/site";
 
 const icons = [IconBuilding, IconScale, IconChart];
 
 const itemLinks: Record<string, string> = {
   "Abertura de empresa": "abertura-de-empresa",
   "Imposto de Renda pessoa física e jurídica": "imposto-de-renda",
-  "Regularização de pendências": "mei",
 };
 
 export function Services() {
-  const cta = primaryCta();
-
   return (
     <section id="servicos" className="bg-cream px-5 py-24 md:px-8 md:py-28">
       <div className="mx-auto max-w-6xl">
@@ -97,18 +94,6 @@ export function Services() {
             );
           })}
         </ul>
-
-        <p className="mt-8 max-w-3xl text-sm leading-relaxed text-muted">
-          {extraServices.lead}{" "}
-          <a
-            href={cta.href}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-olive-deep underline decoration-bronze/60 underline-offset-4 transition hover:decoration-bronze"
-          >
-            {extraServices.text}
-          </a>
-        </p>
 
         <div className="mt-10 flex flex-col gap-3 sm:flex-row sm:items-center">
           <CtaLink variant="ghost">Quero conversar sobre o meu caso</CtaLink>

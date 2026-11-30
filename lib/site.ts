@@ -129,11 +129,6 @@ export const serviceGroups: {
   },
 ];
 
-export const extraServices = {
-  lead: "Também ajudamos com",
-  text: "emissão e renovação de passaporte e autorizações eletrônicas de viagem internacional (ETA e similares).",
-};
-
 export const trustItems = [
   {
     label: "Trajetória",
@@ -193,8 +188,8 @@ export const clientRoutine = [
   },
   {
     day: "20",
-    title: "Impostos",
-    body: "DAS, INSS, FGTS e ICMS — prazo em dia evita multa.",
+    title: "DAS do MEI",
+    body: "Vence todo dia 20. Outros tributos têm prazos próprios, conforme o caso.",
   },
 ] as const;
 
